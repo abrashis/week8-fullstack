@@ -1,0 +1,14 @@
+{
+    "name": "acer/workshop8",
+    "authors": [
+        {
+            "name": "abrashis",
+            "email": "abrashis777@gmail.com"
+        }
+    ],
+    "require": {
+        "illuminate/view": "11.0",
+        "illuminate/filesystem": "11.0",
+        "illuminate/events": "11.0"
+    }
+}
